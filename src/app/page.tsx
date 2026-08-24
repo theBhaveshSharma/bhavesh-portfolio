@@ -28,8 +28,8 @@ const socialLinks = {
 
 const navItems = [
   { label: "Impact", href: "#impact" },
-  { label: "Experience", href: "#experience" },
   { label: "Case Studies", href: "#case-studies" },
+  { label: "Experience", href: "#experience" },
   { label: "Certifications", href: "#certifications" },
 ];
 
@@ -82,9 +82,19 @@ const caseStudies = [
 
 const experience = [
   {
+    company: "Elastic",
+    role: "Consulting Architect",
+    period: "May 2026 - Present",
+    highlights: [
+      "Delivering consulting architecture for observability and search engagements across enterprise service delivery programs.",
+      "Actively contributing to product development for Discovery Intelligence Migration Automation (DIMA) and Discovery Intelligence Upgrade Automation (DIUA).",
+      "Supporting customer modernization, migration, and upgrade initiatives with production-ready Elastic solutions tailored to real-world platform needs.",
+    ],
+  },
+  {
     company: "HyperFlex",
     role: "Elastic Solution Architect | Elastic Consultant",
-    period: "Nov 2023 - Present",
+    period: "Nov 2023 - Apr 2026",
     highlights: [
       "Led enterprise Elastic modernization programs inside the official Elastic Partner ecosystem.",
       "Stabilized multi-node clusters ingesting 2-3TB/day and resolved oversharding, heap pressure, and mapping explosion in production.",
@@ -94,7 +104,7 @@ const experience = [
   {
     company: "Consultadd Inc.",
     role: "Team Lead & Software Engineer 3",
-    period: "Jul 2022 - Present",
+    period: "Jul 2022 - Apr 2026",
     highlights: [
       "Built and mentored a 22-member Elastic engineering team through an Observability Center of Excellence.",
       "Operated enterprise observability platforms across AWS, GCP, VMware Cloud, and on-prem systems.",
@@ -215,16 +225,16 @@ export default function Home() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/60 bg-cyan-100 px-4 py-2 text-sm text-cyan-800">
               <Sparkles className="h-4 w-4" />
-              Elastic Solution Architect | 4x Elastic Certified
+              Consulting Architect at Elastic | 4x Elastic Certified
             </div>
             <h1 className="mt-8 max-w-4xl text-5xl font-semibold tracking-tight text-slate-950 sm:text-6xl lg:text-7xl">
               Building resilient Elastic platforms for high-scale enterprise systems.
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600 sm:text-xl">
-              I design, modernize, and stabilize search and observability
-              platforms across hybrid cloud environments, from Kubernetes-based
-              Elastic deployments to zero-downtime upgrades and disaster
-              recovery strategy.
+              I work as a Consulting Architect at Elastic, delivering
+              observability and search solutions across customer engagements
+              while also building automation products like DIMA and DIUA for
+              migration and upgrade workflows.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -295,11 +305,12 @@ export default function Home() {
                   Bhavesh Sharma
                 </p>
                 <h3 className="mt-2 text-2xl font-semibold text-slate-950">
-                  Elastic Solution Architect
+                  Consulting Architect, Elastic
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">
-                  Designing scalable search, observability, and platform
-                  modernization systems for enterprise environments.
+                  Delivering search and observability architecture while
+                  building migration and upgrade automation products for the
+                  Elastic ecosystem.
                 </p>
               </div>
             </div>
@@ -423,7 +434,7 @@ export default function Home() {
           <SectionIntro
             eyebrow="Career Journey"
             title="From software engineering foundations to enterprise Elastic leadership."
-            description="The experience section is positioned to show progression: hands-on engineering, platform ownership, team leadership, and architecture strategy."
+            description="The experience section now reflects your progression from hands-on engineering and platform leadership to consulting architecture and product development inside Elastic."
           />
           <div className="space-y-5">
             {experience.map((item) => (

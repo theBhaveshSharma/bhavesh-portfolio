@@ -22,9 +22,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bhavesh Sharma | Elastic Solution Architect",
+  title: "Bhavesh Sharma | Consulting Architect at Elastic",
   description:
-    "Portfolio of Bhavesh Sharma, an Elastic Solution Architect specializing in enterprise search, observability, Kubernetes, and high-scale platform modernization.",
+    "Portfolio of Bhavesh Sharma, a Consulting Architect at Elastic specializing in enterprise search, observability, migration automation, upgrade automation, and high-scale platform modernization.",
 };
 
 export default function RootLayout({
