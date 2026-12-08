@@ -34,49 +34,49 @@ const navItems = [
 ];
 
 const stats = [
-  { value: "7+", label: "Years in Elastic architecture" },
-  { value: "2-3 TB per day", label: "Production ingestion at scale" },
-  { value: "200+ nodes", label: "Large clusters stabilized" },
-  { value: "50+", label: "Enterprise transformations delivered" },
+  { value: "7+", label: "Years in cloud and platform architecture" },
+  { value: "50+", label: "Enterprise customer projects delivered" },
+  { value: "22", label: "Engineers scaled in CoE leadership" },
+  { value: "$2M", label: "Funding supported through product strategy" },
 ];
 
 const expertise = [
-  "Elastic architecture for search, logging, APM, and observability",
-  "Zero-downtime major upgrades across self-managed, cloud, and ECK",
-  "Shard optimization, ILM/SLM strategy, and large-scale reindexing",
-  "Elastic on Kubernetes, Terraform automation, and multi-cloud operations",
-  "Kafka and OpenTelemetry based ingestion pipelines",
-  "Production incident stabilization in high-throughput environments",
+  "Cloud and infrastructure architecture across AWS, GCP, Kubernetes, Terraform, and hybrid environments",
+  "Enterprise search and data platforms spanning Elasticsearch, ECK, ILM/SLM, search relevance, and migration strategy",
+  "Observability and reliability engineering with Elastic Observability, APM, OpenTelemetry, Prometheus, and Grafana",
+  "AI and intelligent platforms using RAG patterns, MCP concepts, LLM integrations, and agentic root cause analysis",
+  "Data engineering and streaming with Kafka, ZooKeeper, real-time ingestion pipelines, and log processing",
+  "Customer engineering and solution consulting through technical discovery, POCs, workshops, presales, and executive advisory",
 ];
 
 const caseStudies = [
   {
-    title: "Upgrade Orchestration Platform",
+    title: "Search Modernization for Enterprise Migration",
     summary:
-      "Designed an automated Elasticsearch and Kibana upgrade system with compatibility checks, tier-aware sequencing, and checkpoint-based recovery.",
+      "Led a migration strategy from a competing search platform for a large entertainment organization, starting with an Elastic Serverless POC and progressing to Elastic Cloud Hosted with search relevance optimization.",
     outcome:
-      "Enabled safer 7.x to 9.x production upgrades across self-managed, cloud, and Kubernetes deployments.",
+      "Validated a practical modernization path that combined platform migration, cloud adoption, and better search quality.",
   },
   {
-    title: "Splunk to Elastic Migration Framework",
+    title: "Enterprise Cluster Health and Performance Assessment",
     summary:
-      "Architected a migration platform that scored feasibility, translated SPL to ES|QL, converted mappings, and generated ingestion pipelines.",
+      "Resolved shard configuration issues, lifecycle misconfigurations, ingestion failures, mapping explosion, and cluster bottlenecks during an Elasticsearch assessment and optimization engagement.",
     outcome:
-      "Turned complex platform migration into a repeatable enterprise workflow.",
+      "Improved dashboard response times by 7-11x while stabilizing platform performance and data reliability.",
   },
   {
-    title: "Multi-Account Observability at Scale",
+    title: "AI-Driven Observability Without APM Lock-In",
     summary:
-      "Consolidated logs from 50+ AWS accounts with centralized ingestion, PrivateLink, Elastic Lambda Forwarder, APM, and OTel.",
+      "Architected an observability solution for a global IT services organization using correlation keys across logs and metrics to enable agentic root cause analysis without requiring Elastic APM instrumentation.",
     outcome:
-      "Delivered resilient observability with 99.9%+ uptime across cloud and hybrid environments.",
+      "Created a practical AI-assisted operations workflow tailored to real enterprise instrumentation constraints.",
   },
   {
-    title: "AI-Assisted Elastic Analytics",
+    title: "DIMA and DIUA Product Innovation",
     summary:
-      "Built an NLP-driven query layer using LangChain and Elasticsearch vector store to simplify analytics on operational data.",
+      "Helped shape DIMA for enterprise migration automation and architected DIUA from the ground up for upgrade intelligence, readiness scoring, runbook generation, and orchestration.",
     outcome:
-      "Created a modern interface for faster, more accessible Elastic-based insights.",
+      "Expanded Elastic service delivery with reusable migration and upgrade automation products for customer pilots and internal teams.",
   },
 ];
 
@@ -84,31 +84,31 @@ const experience = [
   {
     company: "Elastic",
     role: "Consulting Architect",
-    period: "May 2026 - Present",
+    period: "Apr 2026 - Present",
     highlights: [
-      "Delivering consulting architecture for observability and search engagements across enterprise service delivery programs.",
-      "Actively contributing to product development for Discovery Intelligence Migration Automation (DIMA) and Discovery Intelligence Upgrade Automation (DIUA).",
-      "Supporting customer modernization, migration, and upgrade initiatives with production-ready Elastic solutions tailored to real-world platform needs.",
+      "Lead enterprise customer engagements across search, observability, cloud, and platform modernization for customers spanning AMER, EMEA, and APJ.",
+      "Architect and deliver consulting engagements, technical discovery, workshops, POCs, and executive-level architecture discussions for enterprise customers.",
+      "Contribute as a senior architect for DIMA and act as primary architect and developer for DIUA, Elastic's discovery intelligence migration and upgrade automation initiatives.",
     ],
   },
   {
     company: "HyperFlex",
-    role: "Elastic Solution Architect | Elastic Consultant",
-    period: "Nov 2023 - Apr 2026",
+    role: "Co-founder | Chief Product Officer | Elastic Solution Architect",
+    period: "Nov 2023 - Mar 2026",
     highlights: [
-      "Led enterprise Elastic modernization programs inside the official Elastic Partner ecosystem.",
-      "Stabilized multi-node clusters ingesting 2-3TB/day and resolved oversharding, heap pressure, and mapping explosion in production.",
-      "Designed disaster recovery workflows with SLM and cross-cloud restore strategies aligned to RPO and RTO targets.",
+      "Built and led a 20+ member cross-functional engineering and product organization across enterprise delivery and product development.",
+      "Helped secure $2M in Seed and Series A funding while defining product vision, architecture, enterprise positioning, and go-to-market direction.",
+      "Developed proprietary solutions for Elastic migration, upgrade automation, NLP-driven search, and platform optimization across global customer programs.",
     ],
   },
   {
     company: "Consultadd Inc.",
     role: "Team Lead & Software Engineer 3",
-    period: "Jul 2022 - Apr 2026",
+    period: "Jan 2020 - Mar 2026",
     highlights: [
-      "Built and mentored a 22-member Elastic engineering team through an Observability Center of Excellence.",
-      "Operated enterprise observability platforms across AWS, GCP, VMware Cloud, and on-prem systems.",
-      "Integrated APM, Synthetic Monitoring, and OpenTelemetry across 250+ servers and 20+ applications.",
+      "Scaled the Elastic and DevOps Center of Excellence into a 22-member engineering organization spanning delivery, architecture, and platform operations.",
+      "Led 50+ enterprise Elastic and Kubernetes projects across cloud and on-prem environments, including observability platforms at approximately 2.3 TB/day ingestion.",
+      "Partnered with customer, sales, and account teams on technical discovery, solution architecture, presales, and modernization initiatives.",
     ],
   },
   {
@@ -136,19 +136,19 @@ const experience = [
 const certifications = [
   {
     title: "Elastic Certified Engineer",
-    href: "https://certified.elastic.co/d7bbbc4d-5631-4dc5-b94a-fd6e0fe17d3b#acc.UzWg7QRO",
+    href: "https://certified.elastic.co/d7bbbc4d-5631-4dc5-b94a-fd6e0fe17d3b#acc.HSVJpK1W",
   },
   {
-    title: "Elastic Certified Analyst",
-    href: "https://certified.elastic.co/247c96b8-f266-4988-ac60-700e48faab63#acc.mdeFAIKB",
+    title: "Elastic Certified Analyst Engineer",
+    href: "https://certified.elastic.co/247c96b8-f266-4988-ac60-700e48faab63#acc.pajZtC1K",
   },
   {
     title: "Elastic Certified Observability Engineer",
-    href: "https://certified.elastic.co/751ba5cf-f63a-4843-beea-f768c3a1b39c#acc.vUqVDzFS",
+    href: "https://certified.elastic.co/751ba5cf-f63a-4843-beea-f768c3a1b39c#acc.N0OPxyHX",
   },
   {
     title: "Elastic Certified SIEM Analyst",
-    href: "https://certified.elastic.co/ef4ad0fb-892d-4afa-98f1-c8e5024cf2dc#acc.DFnE6YH4",
+    href: "https://certified.elastic.co/ef4ad0fb-892d-4afa-98f1-c8e5024cf2dc#acc.2uA7mVwX",
   },
 ];
 
@@ -225,16 +225,16 @@ export default function Home() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/60 bg-cyan-100 px-4 py-2 text-sm text-cyan-800">
               <Sparkles className="h-4 w-4" />
-              Consulting Architect at Elastic | 4x Elastic Certified
+              Cloud & Platform Solutions Architect | 4x Elastic Certified
             </div>
             <h1 className="mt-8 max-w-4xl text-5xl font-semibold tracking-tight text-slate-950 sm:text-6xl lg:text-7xl">
-              Building resilient Elastic platforms for high-scale enterprise systems.
+              Architecting cloud-native platforms, enterprise search, and AI-driven operations.
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600 sm:text-xl">
-              I work as a Consulting Architect at Elastic, delivering
-              observability and search solutions across customer engagements
-              while also building automation products like DIMA and DIUA for
-              migration and upgrade workflows.
+              I am a Consulting Architect at Elastic, partnering with global
+              enterprise customers across AMER, EMEA and APJ on search,
+              observability, cloud modernization, platform engineering, and AI
+              driven solution delivery.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -305,12 +305,12 @@ export default function Home() {
                   Bhavesh Sharma
                 </p>
                 <h3 className="mt-2 text-2xl font-semibold text-slate-950">
-                  Consulting Architect, Elastic
+                  Cloud & Platform Solutions Architect
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">
-                  Delivering search and observability architecture while
-                  building migration and upgrade automation products for the
-                  Elastic ecosystem.
+                  Combining enterprise consulting, customer engineering, and
+                  product innovation across search, observability, cloud
+                  platforms, and AI-driven automation.
                 </p>
               </div>
             </div>
@@ -377,8 +377,8 @@ export default function Home() {
         >
           <SectionIntro
             eyebrow="Core Impact"
-            title="A portfolio built around outcomes, not just tools."
-            description="Your resume already tells a compelling story: you solve difficult distributed systems problems in environments where downtime, data loss, and poor observability are not acceptable."
+            title="Architecture depth across cloud, platforms, data, and AI."
+            description="The updated portfolio reflects a broader solutions-architecture profile: enterprise consulting, customer engineering, platform modernization, AI integration, and hands-on delivery in production-critical environments."
           />
           <div className="grid gap-4 sm:grid-cols-2">
             {expertise.map((item) => (
@@ -398,8 +398,8 @@ export default function Home() {
         <section id="case-studies" className="py-20">
           <SectionIntro
             eyebrow="Featured Work"
-            title="Case studies that make your portfolio feel senior and credible."
-            description="Instead of listing unnamed projects, the site frames your strongest architecture work as business-impact stories with clear technical depth."
+            title="Customer engagements and product bets with visible technical depth."
+            description="The case studies now blend enterprise service delivery with internal product innovation, showing both consulting credibility and hands-on architecture ownership."
           />
           <div className="mt-10 grid gap-5 lg:grid-cols-2">
             {caseStudies.map((study) => (
@@ -434,7 +434,7 @@ export default function Home() {
           <SectionIntro
             eyebrow="Career Journey"
             title="From software engineering foundations to enterprise Elastic leadership."
-            description="The experience section now reflects your progression from hands-on engineering and platform leadership to consulting architecture and product development inside Elastic."
+            description="The experience section now reflects your progression from software engineering and delivery leadership to global consulting architecture, technical presales, and platform product innovation."
           />
           <div className="space-y-5">
             {experience.map((item) => (
@@ -520,21 +520,22 @@ export default function Home() {
                   </h3>
                 </div>
                 <p className="mt-4 text-sm leading-7 text-slate-600">
-                  Host of the HyperFlex Podcast and contributor to Elastic-focused
-                  webinars, workshops, and technical architecture discussions.
+                  Host of the HyperFlex Podcast and speaker across webinars,
+                  architecture workshops, and community sessions focused on
+                  observability, platform engineering, and Elastic innovation.
                 </p>
               </div>
               <div className="rounded-[1.75rem] border border-slate-200 bg-white/75 p-6">
                 <div className="flex items-center gap-3">
                   <Sparkles className="h-5 w-5 text-cyan-700" />
                   <h3 className="text-xl font-semibold text-slate-950">
-                    What Recruiters See
+                    Education & Recognition
                   </h3>
                 </div>
                 <p className="mt-4 text-sm leading-7 text-slate-600">
-                  Deep Elastic specialization, large-scale reliability
-                  engineering, cloud architecture maturity, and visible technical
-                  leadership.
+                  B.Tech in Computer Science and Engineering with AI/ML
+                  specialization from Medi-Caps University, plus the Rashtrapati
+                  Award through Bharat Scouts and Guides.
                 </p>
               </div>
             </div>
@@ -549,12 +550,13 @@ export default function Home() {
             <div className="mt-4 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-2xl">
                 <h2 className="text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
-                  Available for Elastic architecture, modernization, migrations,
-                  and observability transformations.
+                  Available for cloud modernization, enterprise search,
+                  observability, and AI-driven platform initiatives.
                 </h2>
                 <p className="mt-4 text-base leading-7 text-slate-600">
-                  If you need help upgrading, stabilizing, or scaling Elastic
-                  across cloud or Kubernetes environments, I&apos;d love to connect.
+                  If you need help with platform architecture, search,
+                  observability, migration strategy, or customer-facing
+                  technical advisory, I&apos;d love to connect.
                 </p>
               </div>
               <div className="flex flex-wrap gap-4">
